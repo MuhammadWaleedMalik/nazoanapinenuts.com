@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-orange: #f59a11;
+  --color-primary-blue: #094793;
+  --color-menu-yellow: #ffde00;
+  --color-bg-topbar: #f8f8f8;
+  --color-border-color: #eaeaea;
+}
+
+@layer base {
+  :root {
+    --primary-orange: #f59a11;
+    --primary-blue: #094793;
+    --menu-yellow: #ffde00;
+    --bg-topbar: #f8f8f8;
+    --border-color: #eaeaea;
+  }
+  
+  body {
+    @apply antialiased text-gray-800 bg-white;
+  }
+}

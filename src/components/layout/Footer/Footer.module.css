@@ -1,0 +1,77 @@
+.footer {
+  background-color: #fff;
+  border-top: 1px solid var(--border-color);
+  padding: 60px 0 20px;
+  margin-top: 40px;
+}
+
+.footerContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.column h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.column ul {
+  list-style: none;
+}
+
+.column li {
+  margin-bottom: 12px;
+  color: #0066c0; /* Blue link color similar to screenshot */
+  font-size: 14px;
+}
+
+.column li a:hover {
+  text-decoration: underline;
+}
+
+.contactList li {
+  color: #333;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.contactList li::before {
+  content: "•";
+  margin-right: 8px;
+  color: #333;
+  font-size: 10px;
+}
+
+.contactList li a {
+  color: #0066c0;
+}
+
+.serviceList li::before {
+  content: "•";
+  margin-right: 8px;
+  color: #333;
+  font-size: 10px;
+}
+
+.bottomFooter {
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+}
+
+.bottomFooter a {
+  color: #0066c0;
+  margin-left: 5px;
+}
+
+.bottomFooter a:hover {
+  text-decoration: underline;
+}
