@@ -16,11 +16,11 @@ export default function ContactUsPage() {
           </div>
           <div className="mb-4 flex items-start gap-3">
             <strong className="min-w-[80px]">Phone:</strong> 
-            <span className="text-gray-700">+49(1522)625-1119 <br/> +49(162)242-6621</span>
+            <span className="text-gray-700">12345678 <br/> 12345678</span>
           </div>
           <div className="mb-4 flex items-start gap-3">
             <strong className="min-w-[80px]">Email:</strong> 
-            <span className="text-gray-700">info@nazoanapinenuts.com</span>
+            <span className="text-gray-700">nazoanapinenuts@info.com</span>
           </div>
           <div className="mb-4 flex items-start gap-3">
             <strong className="min-w-[80px]">Hours:</strong> 

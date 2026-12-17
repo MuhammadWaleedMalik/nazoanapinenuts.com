@@ -106,9 +106,9 @@ export default function Header() {
             {/* Phone Dropdown */}
             {phoneDropdownOpen && (
               <div className="absolute top-full right-0 mt-4 bg-white border border-gray-200 shadow-lg rounded w-56 flex flex-col z-[60] overflow-hidden">
-                <a href="tel:+4915226251119" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors border-b border-gray-100">Support: +49(1522)625-1119</a>
-                <a href="tel:+491622426621" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors border-b border-gray-100">Sales: +49(162)242-6621</a>
-                <a href="mailto:info@nazoanapinenuts.com" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors">Email Us</a>
+                <a href="tel:12345678" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors border-b border-gray-100">Support: 12345678</a>
+                <a href="tel:12345678" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors border-b border-gray-100">Sales: 12345678</a>
+                <a href="mailto:nazoanapinenuts@info.com" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors">Email Us</a>
               </div>
             )}
           </div>

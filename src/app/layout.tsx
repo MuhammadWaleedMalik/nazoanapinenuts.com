@@ -13,7 +13,9 @@ const inter = Inter({
 import { Providers } from "@/components/Providers";
 
 export const metadata: Metadata = {
-  title: "Nazoana Pine Nuts | Premium Quality Nuts",
+  icons: {"icon":"/nazoanapinenuts.ico"},
+
+  title: "nazoanapinenuts",
   description: "Shop premium quality pine nuts, dried fruits, rice, grains, and spices at Nazoana Pine Nuts.",
 };
 

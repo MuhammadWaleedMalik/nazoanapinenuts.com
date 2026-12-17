@@ -35,10 +35,10 @@ export default function Footer() {
           <h3 className="text-lg font-extrabold text-gray-900 mb-5">Contact Us</h3>
           <ul className="space-y-2 text-sm text-gray-800">
             <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> Kassel, Bunsenstr 89</li>
-            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="tel:+4915226251119" className="text-[#0066c0] hover:underline">+49(1522)625-1119</Link></li>
-            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="tel:+491622426621" className="text-[#0066c0] hover:underline">+49(162)242-6621</Link></li>
+            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="tel:12345678" className="text-[#0066c0] hover:underline">12345678</Link></li>
+            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="tel:12345678" className="text-[#0066c0] hover:underline">12345678</Link></li>
             <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> Mon-Sun 9.00 - 18.00</li>
-            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="mailto:info@nazoanapinenuts.com" className="text-[#0066c0] hover:underline">info@nazoanapinenuts.com</Link></li>
+            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="mailto:nazoanapinenuts@info.com" className="text-[#0066c0] hover:underline">nazoanapinenuts@info.com</Link></li>
           </ul>
         </div>
       </div>
