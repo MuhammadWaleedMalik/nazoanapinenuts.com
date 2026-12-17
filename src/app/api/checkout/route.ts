@@ -20,11 +20,11 @@ export async function POST(req: Request) {
     }
 
     const body = await req.json();
-    const { packageType, cardNumber, expiry, cvv } = body;
+    const { packageType } = body;
 
     // Simple mock validation
-    if (!packageType || !cardNumber || !expiry || !cvv) {
-      return NextResponse.json({ error: "All payment fields are required" }, { status: 400 });
+    if (typeof packageType !== "string" || !packageType) {
+      return NextResponse.json({ error: "Choose a valid package" }, { status: 400 });
     }
 
     await connectDB();
@@ -39,7 +39,7 @@ export async function POST(req: Request) {
     user.isPackageSeized = false;
     await user.save();
 
-    return NextResponse.json({ message: "Payment successful! Package assigned." }, { status: 200 });
+    return NextResponse.json({ message: "Demo checkout complete." }, { status: 200 });
   } catch (error: any) {
     return NextResponse.json({ error: "Invalid request or token expired" }, { status: 500 });
   }

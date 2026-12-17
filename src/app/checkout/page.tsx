@@ -12,12 +12,7 @@ function CheckoutContent() {
   const { user, fetchUser } = useAuth();
   
   const [loading, setLoading] = useState(false);
-  const [formData, setFormData] = useState({
-    cardNumber: '',
-    expiry: '',
-    cvv: '',
-    nameOnCard: ''
-  });
+  
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -38,18 +33,13 @@ function CheckoutContent() {
       const res = await fetch('/api/checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          packageType: packageType || 'basic',
-          cardNumber: formData.cardNumber,
-          expiry: formData.expiry,
-          cvv: formData.cvv
-        }),
+        body: JSON.stringify({ packageType: packageType || 'basic' }),
       });
 
       const data = await res.json();
 
       if (res.ok) {
-        toast.success(data.message || 'Payment successful!');
+        toast.success(data.message || 'Demo checkout complete');
         await fetchUser();
         router.push('/');
       } else {
@@ -73,35 +63,13 @@ function CheckoutContent() {
           </div>
 
           <form onSubmit={handleCheckout} className="space-y-5">
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">Name on Card *</label>
-              <input type="text" name="nameOnCard" required value={formData.nameOnCard} onChange={handleChange} className="w-full p-3 border border-gray-300 rounded focus:border-[#f59a11] outline-none" placeholder="John Doe" />
-            </div>
-            
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">Card Number *</label>
-              <input type="text" name="cardNumber" required value={formData.cardNumber} onChange={handleChange} className="w-full p-3 border border-gray-300 rounded focus:border-[#f59a11] outline-none" placeholder="1234 5678 9101 1121" />
-            </div>
-
-            <div className="grid grid-cols-2 gap-4">
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">Expiry Date *</label>
-                <input type="text" name="expiry" required value={formData.expiry} onChange={handleChange} className="w-full p-3 border border-gray-300 rounded focus:border-[#f59a11] outline-none" placeholder="MM/YY" />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">CVV *</label>
-                <input type="text" name="cvv" required value={formData.cvv} onChange={handleChange} className="w-full p-3 border border-gray-300 rounded focus:border-[#f59a11] outline-none" placeholder="123" />
-              </div>
-            </div>
-
-            <button 
+                <p role="note">Demo checkout. No payment will be charged.</p>
+                <button 
               type="submit" 
               disabled={loading}
               className="w-full py-4 mt-4 bg-[#2E7D32] hover:bg-[#1B5E20] disabled:opacity-50 text-white font-bold rounded transition"
-            >
-              {loading ? 'Processing...' : 'Complete Payment'}
-            </button>
-          </form>
+            >Confirm demo checkout</button>
+              </form>
         </div>
       </div>
     </div>
