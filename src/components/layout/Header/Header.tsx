@@ -100,7 +100,7 @@ export default function Header() {
 
           <div className="flex items-center gap-2 font-bold text-base cursor-pointer relative group" ref={phoneRef} onClick={() => setPhoneDropdownOpen(!phoneDropdownOpen)}>
             <FaPhoneAlt className="text-gray-400 text-lg group-hover:text-[#094793] transition-colors" />
-            <span className="group-hover:text-[#094793] transition-colors">+49(1522)625-1119</span>
+            <span className="group-hover:text-[#094793] transition-colors">12345678</span>
             <FiChevronDown className={`text-[#094793] text-sm transition-transform ${phoneDropdownOpen ? 'rotate-180' : ''}`} />
             
             {/* Phone Dropdown */}
@@ -108,7 +108,7 @@ export default function Header() {
               <div className="absolute top-full right-0 mt-4 bg-white border border-gray-200 shadow-lg rounded w-56 flex flex-col z-[60] overflow-hidden">
                 <a href="tel:12345678" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors border-b border-gray-100">Support: 12345678</a>
                 <a href="tel:12345678" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors border-b border-gray-100">Sales: 12345678</a>
-                <a href="mailto:nazoanapinenuts@info.com" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors">Email Us</a>
+                <a href="mailto:contact@nazoanapinenuts.invalid" className="px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 hover:text-[#f59a11] transition-colors">Email Us</a>
               </div>
             )}
           </div>

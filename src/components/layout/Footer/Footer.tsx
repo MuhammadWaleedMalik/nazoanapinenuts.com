@@ -38,7 +38,7 @@ export default function Footer() {
             <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="tel:12345678" className="text-[#0066c0] hover:underline">12345678</Link></li>
             <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="tel:12345678" className="text-[#0066c0] hover:underline">12345678</Link></li>
             <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> Mon-Sun 9.00 - 18.00</li>
-            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="mailto:nazoanapinenuts@info.com" className="text-[#0066c0] hover:underline">nazoanapinenuts@info.com</Link></li>
+            <li className="flex items-start"><span className="text-[10px] mr-2 mt-1">•</span> <Link href="mailto:contact@nazoanapinenuts.invalid" className="text-[#0066c0] hover:underline">contact@nazoanapinenuts.invalid</Link></li>
           </ul>
         </div>
       </div>

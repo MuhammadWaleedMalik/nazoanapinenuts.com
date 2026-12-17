@@ -20,7 +20,7 @@ export default function ContactUsPage() {
           </div>
           <div className="mb-4 flex items-start gap-3">
             <strong className="min-w-[80px]">Email:</strong> 
-            <span className="text-gray-700">nazoanapinenuts@info.com</span>
+            <span className="text-gray-700">contact@nazoanapinenuts.invalid</span>
           </div>
           <div className="mb-4 flex items-start gap-3">
             <strong className="min-w-[80px]">Hours:</strong> 
